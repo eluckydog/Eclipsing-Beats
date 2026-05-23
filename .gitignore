@@ -1,0 +1,12 @@
+# sample/       �?测试用小样本（单 TESS sector ~19 MB�?sample/
+
+# 用户自行下载全量数据时的输出目录
+data/tess_lc/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+__pycache__/
+*.pyc
+.pytest_cache/

@@ -1,0 +1,8 @@
+name,type,period_d,ra,dec,vmag,tess_sectors,notes
+Algol,EA,2.867,47.04,+40.96,2.12,"S18,S58,S85",Algol type
+beta_Lyrae,EB,12.94,282.44,+33.36,3.42,"S14,S26,S40,S53,S54",beta Lyr type
+W_UMa,EW,0.333,167.68,+55.97,7.75,"S21,S48,S75",W UMa type
+VW_Cep,EW,0.278,311.83,+75.72,7.28,"S17,S19,S24,S25,S26,S52,S53,S57,S58,S59,S73,S77,S78,S79,S84,S85,S86",contact binary
+YY_Gem,EA,0.814,112.74,+22.57,9.10,"S46,S71,S72",detached M dwarf
+TX_Her,EA,2.060,260.62,+34.72,7.43,"S25,S26,S52,S53,S79",typical Algol
+V444_Cyg,EB,4.212,304.19,+37.19,8.00,"S14,S15,S41,S55,S75",WR+O binary
